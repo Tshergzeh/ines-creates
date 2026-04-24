@@ -7,7 +7,7 @@ import { useState } from "react";
 
 export default function LandingPage() {
   const [page, setPage] = useState("home");
-  const [selectedPackage, setSelectedPackage] = useState(null);
+  const [selectedPackage, setSelectedPackage] = useState<string | null>(null);
 
   // Cursive font only (no gold color)
   const cursiveStyle = { fontFamily: "'Allura', cursive" };
